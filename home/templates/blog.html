@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'blog.css'%}">
+<section class="blog-section">
+    <div class="container">
+        <h1>Our Blog</h1>
+        <p>Check out our latest posts and tutorials below:</p>
+
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="{% static 'pages/blog1.jpg' %}" alt="Blog 1">
+                <h2>Understanding Django Models</h2>
+                <p>Django models are the backbone of your database structure. Learn how to design and use them efficiently.</p>
+                <a href="#">Read More</a>
+            </div>
+
+            <div class="blog
+{% endblock %}
